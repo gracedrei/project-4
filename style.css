@@ -1,0 +1,81 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+.hero {
+  background-image: linear-gradient(
+      rgba(0,0,0,0.5),
+      rgba(0,0,0,0.5)
+    ),
+    url("what-on-tap.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 60vh;
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+}
+body {
+  margin: 0;
+}
+
+footer {
+  width: 100%;
+}
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
+#lateNightCarousel .carousel-item img {
+  height: 50vh;
+  width: 100%;
+  object-fit: cover;
+}
+.burger-section {
+  background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.95)),
+              url('your-background.jpg') center/cover no-repeat;
+}
+
+.burger-section img {
+  max-width: 800px;
+  width: 100%;
+}
+
+.burger-section table {
+  background: transparent;
+}
+
+.burger-section thead {
+  background-color: rgba(255, 193, 7, 0.2); /* subtle yellow */
+}
+
+.burger-section th {
+  color: #ffc107;
+  text-transform: uppercase;
+}
+
+.burger-section td {
+  color: black;
+}
+.burger-section {
+  margin-bottom: 80px;
+}
+.btn {
+  background-color: #ffc107 !important;
+  border: none !important;
+  color: black !important;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e0a800 !important;
+  transform: translateY(-2px);
+}
+.navbar-brand img {
+  height: 40px;
+  width: auto;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #ffc107;
+}
